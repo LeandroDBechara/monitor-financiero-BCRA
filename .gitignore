@@ -1,0 +1,11 @@
+# Credenciales: nunca versionar
+.env
+.databrickscfg
+*.token
+secrets*
+# Temporales
+.DS_Store
+Thumbs.db
+~$*
+*.pbix.bak
+.pbi/
