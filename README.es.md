@@ -38,7 +38,7 @@ Todo vive en un catálogo de Unity Catalog llamado `bcra`, con un esquema por ca
 
 | API | Qué se usa |
 |---|---|
-| **Estadísticas Monetarias v4.0** | Catálogo de variables (4.037), metodología de cada una y series diarias de 9 indicadores |
+| **Estadísticas Monetarias v4.0** | Catálogo de variables (4.037), metodología de cada una y series diarias de 10 indicadores |
 | **Estadísticas Cambiarias v1.0** | Maestro de monedas y cotizaciones diarias de USD y EUR |
 
 Las APIs son públicas y no requieren autenticación, pero el BCRA puede limitar la tasa de consultas por IP, por lo que el pipeline pagina con pausas y reintentos.

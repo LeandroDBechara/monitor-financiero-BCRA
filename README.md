@@ -40,7 +40,7 @@ Everything lives in a Unity Catalog catalog named `bcra`, with one schema per la
 
 | API | What is used |
 |---|---|
-| **Monetary Statistics v4.0** | Variable catalog (4,037), methodology for each one, and daily series for 9 indicators |
+| **Monetary Statistics v4.0** | Variable catalog (4,037), methodology for each one, and daily series for 10 indicators |
 | **Exchange Rate Statistics v1.0** | Currency master and daily USD and EUR quotes |
 
 The APIs are public and need no authentication, but the BCRA may rate-limit by IP, so the pipeline paginates with pauses and retries.
